@@ -1,0 +1,134 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: #fffdf7;
+  margin: 0;
+  padding: 0;
+}
+
+.header {
+  background-color: #f4ce14;
+  color: #333;
+  text-align: center;
+  padding: 2rem 1rem;
+  border-bottom: 3px solid #495e57;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+}
+
+.header p {
+  font-size: 1.1rem;
+  margin-top: 0.5rem;
+}
+
+.booking-form {
+  background: #ffffff;
+  max-width: 500px;
+  margin: 3rem auto;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.booking-form h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #495e57;
+}
+
+.booking-form label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 0.8rem;
+  color: #333;
+}
+
+.booking-form input,
+.booking-form textarea {
+  width: 100%;
+  padding: 0.7rem;
+  margin-top: 0.3rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.booking-form input:focus,
+.booking-form textarea:focus {
+  border-color: #f4ce14;
+  box-shadow: 0 0 4px rgba(244, 206, 20, 0.5);
+  outline: none;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 0.9rem;
+  background-color: #495e57;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.submit-btn:hover {
+  background-color: #3b4d46;
+}
+
+.required {
+  color: red;
+}
+
+.confirmation-card {
+  background: #ffffff;
+  max-width: 500px;
+  margin: 3rem auto;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.confirmation-card h2 {
+  color: #495e57;
+  margin-bottom: 1rem;
+}
+
+.confirmation-card button {
+  margin-top: 1.5rem;
+  padding: 0.8rem 1.2rem;
+  background-color: #f4ce14;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.confirmation-card button:hover {
+  background-color: #e0bb0f;
+}
+
+.footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #495e57;
+  color: white;
+  margin-top: 3rem;
+}
+
+@media (max-width: 600px) {
+  .booking-form {
+    margin: 2rem 1rem;
+    padding: 1.5rem;
+  }
+
+  .header h1 {
+    font-size: 1.8rem;
+  }
+}
